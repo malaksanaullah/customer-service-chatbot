@@ -1,0 +1,11 @@
+.venv/
+.venv311/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+.env
+.streamlit/
+*.log
+.pytest_cache/
+.vscode/
